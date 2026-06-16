@@ -1,1 +1,291 @@
 <h1>Tristan</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tristan | Grade 11 Physics Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #1a2436;
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: #0f2447;
+            padding: 1.2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            color: #fff;
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+
+        .nav-links a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin-left: 2rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #d4af37;
+        }
+
+        /* Section Base Style */
+        section {
+            padding: 8rem 5% 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            color: #0f2447;
+            border-bottom: 3px solid #d4af37;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+
+        /* Hero Section */
+        #home {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-top: 0;
+        }
+
+        .hero h1 {
+            font-size: 3.8rem;
+            color: #0f2447;
+            margin-bottom: 0.8rem;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: #475569;
+            max-width: 600px;
+            margin-bottom: 2.5rem;
+        }
+
+        .btn {
+            padding: 0.9rem 2.2rem;
+            background-color: #0f2447;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 500;
+            transition: background 0.3s ease;
+            width: fit-content;
+        }
+
+        .btn:hover {
+            background-color: #1a376b;
+        }
+
+        /* About Section */
+        #about p {
+            font-size: 1.1rem;
+            max-width: 900px;
+            color: #334155;
+        }
+
+        /* Academics Section */
+        .award-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border-left: 6px solid #d4af37;
+            max-width: 700px;
+        }
+
+        .award-card h3 {
+            color: #0f2447;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+
+        .gold-text {
+            color: #b8860b;
+            font-weight: 600;
+        }
+
+        /* Project Section */
+        .project-card {
+            background: white;
+            padding: 2.2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            max-width: 900px;
+        }
+
+        .project-card h3 {
+            font-size: 1.5rem;
+            color: #0f2447;
+            margin-bottom: 1rem;
+        }
+
+        /* Sports & Clubs Section */
+        .activities-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+
+        .activity-box {
+            background: white;
+            padding: 1.8rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .activity-box h3 {
+            color: #0f2447;
+            margin-bottom: 0.8rem;
+        }
+
+        /* Contact Section */
+        #contact p {
+            font-size: 1.1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0f2447;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: flex;
+                flex-direction: column;
+                gap: 0.8rem;
+                text-align: right;
+            }
+            .nav-links a {
+                margin-left: 0;
+            }
+            .hero h1 {
+                font-size: 2.6rem;
+            }
+            section {
+                padding-top: 10rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Tristan | Physics Portfolio</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#academics">Academics</a>
+            <a href="#project">Featured Project</a>
+            <a href="#activities">Sports & Clubs</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Landing -->
+    <section id="home" class="hero">
+        <h1>Tristan</h1>
+        <p>Grade 11 Student | Prospective Physics Undergraduate</p>
+        <a href="#about" class="btn">Learn About Me</a>
+    </section>
+
+    <!-- About Me -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            As an enthusiastic Grade 11 learner, I balance rigorous physics study with team sports to build discipline, problem-solving and collaboration skills. I’m endlessly curious about how natural physical laws shape our world, and I love applying logical thinking both in the classroom and when coordinating group football events. I strive to combine academic excellence with sportsmanship, and hope to pursue advanced Physics at university to explore theoretical and experimental science. Every challenge I face in class and on the field teaches me patience, critical reasoning and leadership—qualities I bring to all my academic and personal projects.
+        </p>
+    </section>
+
+    <!-- Academics & Awards -->
+    <section id="academics">
+        <h2 class="section-title">Academics & Awards</h2>
+        <div class="award-card">
+            <h3>Academic Achievements</h3>
+            <p>
+                Throughout my high school studies, I have consistently achieved <strong>A Star</strong> grades across all core subjects, with a particular focus on mathematics and sciences to prepare for my Physics degree.
+            </p>
+            <br>
+            <p class="gold-text">Award Received: Gold Level Academic Award</p>
+            <p>This gold award recognises consistent top-tier academic performance, commitment to independent study, and outstanding results in STEM coursework.</p>
+        </div>
+    </section>
+
+    <!-- Featured Project -->
+    <section id="project">
+        <h2 class="section-title">Featured Project: School Football Match Organisation</h2>
+        <div class="project-card">
+            <h3>My Proudest Coordination Project</h3>
+            <p>
+                I planned and managed a full inter-class school football match from start to finish. This involved scheduling game times, coordinating player teams, arranging equipment, managing spectator safety, and resolving logistical issues on match day.
+            </p>
+            <br>
+            <p>
+                This project strengthened my organisational logic, forward planning and teamwork—skills that directly transfer to scientific experimental design and problem-solving in Physics. Running a large team event taught me how to break complex tasks into clear, sequential steps, a mindset I use when tackling physics theories and lab work.
+            </p>
+        </div>
+    </section>
+
+    <!-- Sports & Clubs -->
+    <section id="activities">
+        <h2 class="section-title">Sports & Clubs</h2>
+        <div class="activities-container">
+            <div class="activity-box">
+                <h3>Football Club</h3>
+                <p>Active member of the school football club. I attend weekly training sessions, participate in team scrimmages, and support match planning alongside my peers. Team football has built my communication and collaborative leadership abilities.</p>
+            </div>
+            <div class="activity-box">
+                <h3>Basketball</h3>
+                <p>Competitive basketball participant for my grade cohort. Regular competitive play improves my focus, quick strategic thinking, and resilience under pressure—traits valuable for complex physics problem solving.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2 class="section-title">Contact</h2>
+        <p>Email: tristan.student@email.com (Replace this with your personal email)</p>
+        <p style="margin-top:1rem;">Feel free to reach out for any inquiries regarding my portfolio, academic work or extracurricular experience.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Tristan | Grade 11 Prospective Physics Student</p>
+        <p style="margin-top:0.5rem; font-size:0.9rem;">© 2026 Personal University Application Portfolio</p>
+    </footer>
+</body>
+</html>
